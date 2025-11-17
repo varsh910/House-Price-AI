@@ -1,0 +1,5 @@
+{
+  "name": "AI House Price Predictor",
+  "description": "An intelligent web application that leverages the Gemini API to predict house prices based on key features like square footage, number of bedrooms, and location. Provides users with an estimated value, a likely price range, and AI-driven reasoning for the prediction.",
+  "requestFramePermissions": []
+}
